@@ -1,0 +1,45 @@
+name: Vérification
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verification:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      # Fichiers LFS mis en cache : chaque exécution ne retélécharge que ceux qui ont changé (quota de bande passante LFS)
+      - uses: actions/checkout@v4
+      - name: Liste des fichiers LFS
+        run: git lfs ls-files -l | cut -d' ' -f1 | sort > .lfs-ids
+      - name: Cache LFS
+        uses: actions/cache@v4
+        with:
+          path: .git/lfs
+          key: lfs-${{ hashFiles('.lfs-ids') }}
+          restore-keys: lfs-
+      - name: Récupération LFS
+        run: git lfs pull
+      - name: Paquets (rendu logiciel sans écran)
+        run: sudo apt-get update && sudo apt-get install -y xvfb libgl1-mesa-dri libglu1-mesa unzip
+      - name: Cache de Godot
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/godot
+          key: godot-4.4.1-linux
+      - name: tools/ci/run.sh
+        run: tools/ci/run.sh
+        env:
+          CI_OUT: ${{ github.workspace }}/ci_out
+      - name: Résumé
+        if: always()
+        run: cat ci_out/resume.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Captures et journaux
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification
+          path: ci_out/

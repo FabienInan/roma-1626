@@ -1,0 +1,13 @@
+[
+ {"nom": "stp_facade", "repere": "st_peters_1626", "camera": [200, 12, 25], "cible": [140, 15, 0]},
+ {"nom": "stp_portique", "repere": "st_peters_1626", "camera": [131, 3.2, 30], "cible": [128, 6, -20]},
+ {"nom": "stp_nef", "repere": "st_peters_1626", "camera": [112, 3.2, 4], "cible": [0, 20, 0]},
+ {"nom": "stp_croisee", "repere": "st_peters_1626", "camera": [30, 3.2, 6], "cible": [-5, 12, 0]},
+ {"nom": "stp_coupole", "repere": "st_peters_1626", "camera": [2, 3.2, 2], "cible": [0, 110, 0.5]},
+ {"nom": "stp_confession", "repere": "st_peters_1626", "camera": [19, 2.2, 3], "cible": [8, 0.4, 0]},
+ {"nom": "stp_saint_pierre", "repere": "st_peters_1626", "camera": [25.9, 2.2, -5.2], "cible": [25.9, 2.3, -10.2]},
+ {"nom": "stp_paul3", "repere": "st_peters_1626", "camera": [9.8, 2.6, 9.8], "cible": [15.8, 3.0, 15.8]},
+ {"nom": "stp_choeur", "repere": "st_peters_1626", "camera": [59.6, 2.6, 33.5], "cible": [59.6, 2.4, 39.5]},
+ {"nom": "stp_transept", "repere": "st_peters_1626", "camera": [0, 3.2, 20], "cible": [0, 15, 68]},
+ {"nom": "stp_toits", "repere": "st_peters_1626", "camera": [120, 120, 140], "cible": [20, 40, 0]}
+]

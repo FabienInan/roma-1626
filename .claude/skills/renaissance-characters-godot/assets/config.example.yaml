@@ -1,0 +1,38 @@
+# Configuration de forge.py. Tout est optionnel : les valeurs par défaut sont dans le script.
+
+output_dir: build          # états de suivi, rapports
+max_attempts: 3            # refus de revue tolérés par étape avant d'appeler l'utilisateur
+
+# Profil mémoire. auto = d'après la mémoire de la machine (32 Go et plus : standard ; 16 à 31 Go : light ;
+# moins : minimal). `forge.py init` écrit ici le profil adapté à la machine.
+#   standard : Pixal3D + FLUX.2 klein normal
+#   light    : Pixal3D + FLUX.2 klein allégé (environ 5 Go au lieu de 9)
+#   minimal  : Stable Fast 3D (le plus léger et rapide, mais moins fidèle) + FLUX.2 klein allégé, finition légère
+# Escalade si la mémoire sature : standard -> light -> minimal (voir SKILL.md, « Profils mémoire »).
+profile: auto
+
+assetfurnace:
+  dir: ~/image-to-3dlab    # dossier d'installation (celui où se trouve le fichier `lab`)
+  pixel_match: true        # recolle les vrais pixels de l'image sur le modèle (visages, motifs)
+  # Ces réglages viennent du profil ; les décommenter pour les imposer :
+  # engine: pixal3d        # pixal3d | sf3d | hunyuan3d-mlx | trellis2 (Claude vérifie avec l'outil `options`)
+  # image_model: flux2-klein-light
+  # finish_detail: game    # light | game | more | un nombre de faces. Jamais « full » : il ne se rigge pas.
+  # front_back: false      # dessiner aussi le dos (dos plus fidèle, 6,6 Go de poids en plus)
+
+# Un fichier par mouvement. label = nom du clip dans Godot (gardez idle, walk, run : le script de
+# personnage boucle et joue par mot-clé). search = mots à chercher parmi les 21 mouvements.
+moves:
+  - {label: idle, search: idle}
+  - {label: walk, search: walk}
+  - {label: run,  search: run}
+
+# Aller plus vite : reprendre les mouvements d'un personnage de référence pour tous les autres
+# (saute l'étape d'animation). À réserver aux figurants : voir SKILL.md, « Aller plus vite ».
+# Le personnage de référence est animé normalement et doit être assemblé (`ingest`) en premier.
+# reuse_moves_from: marchand_florence
+
+godot:
+  project: ../mon-jeu        # dossier contenant project.godot (relatif à ce dossier de travail)
+  bin: /Applications/Godot.app/Contents/MacOS/Godot
+  characters_dir: characters # sous res://

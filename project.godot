@@ -1,0 +1,54 @@
+; Roma 1532 - Le Borgo  (Godot 4.4+)
+config_version=5
+
+[application]
+
+config/name="Roma 1626 - Le Borgo"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.4", "Forward Plus")
+
+[autoload]
+
+Game="*res://scripts/game.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[layer_names]
+
+3d_physics/layer_1="monde"
+3d_physics/layer_2="pnj"
+3d_physics/layer_3="joueur"
+
+[physics]
+
+common/physics_interpolation=true
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+occlusion_culling/use_occlusion_culling=true
+
+lights_and_shadows/directional_shadow/size=8192
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+lights_and_shadows/positional_shadow/soft_shadow_filter_quality=3
+anti_aliasing/quality/screen_space_aa=1
+
+[shader_globals]
+
+wind_dir={
+"type": "vec2",
+"value": Vector2(0.86, 0.5)
+}
+wind_strength={
+"type": "float",
+"value": 0.45
+}
+wind_gust={
+"type": "float",
+"value": 0.0
+}

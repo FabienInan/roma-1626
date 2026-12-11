@@ -1,0 +1,1951 @@
+{
+ "meta": {
+  "name": "Rome — le Borgo et le Rione Ponte, année 1626",
+  "year": 1626.88,
+  "date_label": "18 novembre 1626",
+  "origin_ll": [
+   41.9031,
+   12.4663
+  ],
+  "m_per_deg": [
+   111050.0,
+   82866.0
+  ],
+  "axes": "x = est, z = sud (mètres) ; origine = centre du Castel Sant'Angelo",
+  "bounds": [
+   -1250,
+   -450,
+   1950,
+   1100
+  ],
+  "note": "Coordonnées des repères issues de Wikipedia / Turismo Roma (voir sources). Les tracés de rues sont déduits des sources textuelles et du parcellaire moderne ; les ruelles et les maisons courantes sont générées selon une typologie."
+ },
+ "sources": {
+  "wp_castel": {
+   "title": "Castel Sant'Angelo — Wikipedia (coordonnées 41.9031, 12.4663)",
+   "url": "https://en.wikipedia.org/wiki/Castel_Sant%27Angelo"
+  },
+  "wp_ponte": {
+   "title": "Ponte Sant'Angelo — Wikipedia (coordonnées, 135 m, 5 arches ; statues de Pierre et Paul en 1534-1535)",
+   "url": "https://en.wikipedia.org/wiki/Ponte_Sant%27Angelo"
+  },
+  "ah_ponte": {
+   "title": "Ponte Sant'Angelo — chapelles de la tête de pont démolies en 1527 ou 1530",
+   "url": "https://www.ancient-history-sites.com/?p=169995"
+  },
+  "wp_bridges": {
+   "title": "Ponts Umberto I, Vittorio Emanuele II, Principe Amedeo, Cavour — coordonnées (cours du Tibre)",
+   "url": "https://en.wikipedia.org/wiki/Ponte_Vittorio_Emanuele_II"
+  },
+  "wp_passetto": {
+   "title": "Passetto di Borgo — Wikipedia (environ 800 m, coordonnées 41.90333, 12.46167)",
+   "url": "https://en.wikipedia.org/wiki/Passetto_di_Borgo"
+  },
+  "wp_borgo": {
+   "title": "Borgo (rione de Rome) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Borgo_(rione_of_Rome)"
+  },
+  "wp_borgo_nuovo": {
+   "title": "Borgo Nuovo (via Alessandrina) — ouverte en 1499-1500 ; coordonnées 41.9025, 12.46211",
+   "url": "https://en.wikipedia.org/wiki/Borgo_Nuovo_(Rome)"
+  },
+  "wp_borgo_vecchio": {
+   "title": "Borgo Vecchio (Rome) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Borgo_Vecchio_(Rome)"
+  },
+  "wp_bss": {
+   "title": "Borgo Santo Spirito — Wikipedia (coordonnées 41.90167, 12.4625 ; palais della Rovere au nord de la rue)",
+   "url": "https://en.wikipedia.org/wiki/Borgo_Santo_Spirito"
+  },
+  "wp_santo_spirito": {
+   "title": "Santo Spirito in Sassia et Ospedale di Santo Spirito — Wikipedia, Turismo Roma (coordonnées)",
+   "url": "https://en.wikipedia.org/wiki/Ospedale_di_Santo_Spirito"
+  },
+  "wp_old_stpeters": {
+   "title": "Old St. Peter's Basilica — Wikipedia (cinq nefs, atrium, Navicella, démolition progressive jusqu'en 1605)",
+   "url": "https://en.wikipedia.org/wiki/Old_St._Peter%27s_Basilica"
+  },
+  "lees_milne": {
+   "title": "J. Lees-Milne, Saint Peter's — atrium (env. 61 × 55 m), cantharus, loggia de la Bénédiction (1463-1492)",
+   "url": "http://stpetersbasilica.info/Docs/JLM/SaintPeters-4.htm"
+  },
+  "brit_stpeters": {
+   "title": "Britannica — St. Peter's Basilica (chantier commencé en 1506 ; mur de séparation sous Paul III)",
+   "url": "https://www.britannica.com/topic/Saint-Peters-Basilica"
+  },
+  "spb_chrono": {
+   "title": "Guide to St Peter's Basilica, chronologie : tombeau d'Innocent VIII remonté en 1621 ; tombeau de Paul III transféré en 1628 ; premier tableau d'autel en mosaïque en 1627-1629",
+   "url": "https://stpetersbasilica.info/Docs/Msc/Chronology.htm"
+  },
+  "eng_piers": {
+   "title": "Engineering Rome — piliers de Bramante (env. 90 pieds) et arcs (env. 150 pieds)",
+   "url": "https://engineeringrome.org/the-engineering-behind-saint-peters-basilica/"
+  },
+  "wp_altar": {
+   "title": "Baldaquin de Saint-Pierre — coordonnées 41.90222, 12.45333 (autel au-dessus de la tombe, inchangé)",
+   "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Baldachin"
+  },
+  "wp_caprini": {
+   "title": "Palazzo Caprini (Bramante, vers 1510 ; maison de Raphaël)",
+   "url": "https://en.wikipedia.org/wiki/Palazzo_Caprini"
+  },
+  "wp_torlonia": {
+   "title": "Palazzo Torlonia (Castellesi), commencé en 1496 — Turismo Roma (coordonnées 41.902476, 12.46117)",
+   "url": "https://turismoroma.it/en/places/palazzo-torlonia-giraud"
+  },
+  "wp_convertendi": {
+   "title": "Palazzo dei Convertendi — position de la piazza Scossacavalli",
+   "url": "https://en.wikipedia.org/wiki/Palazzo_dei_Convertendi"
+  },
+  "wp_sistine": {
+   "title": "Chapelle Sixtine (1477-1481) — coordonnées approximatives",
+   "url": "https://en.wikipedia.org/wiki/Sistine_Chapel"
+  },
+  "typology": {
+   "title": "Typologie générique des maisons romaines du XVe-XVIe siècle (règles du moteur, à documenter)",
+   "url": ""
+  },
+  "alfarano_1590": {
+   "title": "Tiberio Alfarano, Almae Urbis Divi Petri Veteris Novique Templi Descriptio (Rome, 1590, gravure de Natale Bonifacio) : plan superposant l'ancienne et la nouvelle basilique — mesuré à l'échelle graphique (palmes romaines)",
+   "url": ""
+  },
+  "heemskerck_1533": {
+   "title": "Dessin du chantier de Saint-Pierre vu depuis la vieille nef vers l'ouest, vers 1533-1536 (attribué à Maarten van Heemskerck) : arc de Bramante, tegurio, abside constantinienne",
+   "url": ""
+  },
+  "brewer_1891": {
+   "title": "H. W. Brewer, « Old Saint Peter's, Rome, about the year 1450 », reconstitution (1891)",
+   "url": ""
+  },
+  "vat_facade": {
+   "title": "Vatican, « Façade de la Basilique » : Maderno 1607-1614, statues 1612-1614, colonnes de 27,48 m, fronton 30 × 7,50 m, statues 5,65 m (Christ 6 m)",
+   "url": "https://www.vatican.va/content/vatican/fr/ra/facciata-basilica.html"
+  },
+  "vat_dome": {
+   "title": "Vatican, « Dome and Lantern » : diamètre extérieur 58,90 m, intérieur 41,50 m, 133,30 m jusqu'au sommet de la croix, boule 2,50 m, croix 3,33 m",
+   "url": "https://www.vatican.va/content/vatican/pl/ra/cupolone-lanterna.html"
+  },
+  "wondermondo": {
+   "title": "Wondermondo, St Peter's Basilica : façade 114,69 × 45,55 m, longueur extérieure 211,5 m, coupole 136,57 m, diamètre 41,47 m",
+   "url": "https://wondermondo.com/st-peters-basilica"
+  },
+  "cec_dims": {
+   "title": "Notes de cours (CEC) : pilastres de 108 pieds avec l'entablement, attique de 39 pieds autour de l'édifice ; consécration le 18 novembre 1626",
+   "url": "https://cec.nic.in/webpath/curriculum/Module/Arch/Paper09/7/downloads/faq.pdf"
+  },
+  "benjie_dims": {
+   "title": "Récapitulatif de dimensions (longueur 220 m, largeur 150 m, tambour 20 m de haut, lanternon 19 m) — source secondaire",
+   "url": "https://benjielayug.com/?p=11240"
+  },
+  "pbase_facade": {
+   "title": "Maderno's facade : travertin, ordre corinthien géant, fronton, attique, statues ; inscription de Paul V (1612)",
+   "url": "https://pbase.com/shaunwin/image/93737090"
+  },
+  "stpb_facade": {
+   "title": "stpetersbasilica.info, Façade : attique à huit fenêtres carrées et petits pilastres, balustrade, 13 statues ; attique de Michel-Ange prolongé par Maderno",
+   "url": "https://mail.stpetersbasilica.info/Exterior/Facade/Facade.htm"
+  },
+  "stpb_statues": {
+   "title": "stpetersbasilica.info, statues de la façade (1612-1613) et sculpteurs",
+   "url": "https://mail.stpetersbasilica.info/Exterior/Facade/Facade.htm"
+  },
+  "stpb_square": {
+   "title": "stpetersbasilica.info, la place : obélisque déplacé par Fontana en 1586 ; fontaine de Maderno (1613)",
+   "url": "https://stpetersbasilica.info/Exterior/SP-Square-Area.htm.imhbak.2010-02-05"
+  },
+  "cesi_dome": {
+   "title": "Palazzo Cesi, la coupole : tambour achevé à la mort de Michel-Ange (1564), coupole surhaussée, nervures sur colonnes jumelées, lanternon de Fontana",
+   "url": "https://www.palazzocesi.it/?p=69"
+  },
+  "wp_obelisks": {
+   "title": "Wikipedia, List of obelisks in Rome : obélisque du Vatican 41,902250 / 12,457250 ; 25,5 m (41 m avec la base)",
+   "url": "https://en.wikipedia.org/wiki/List_of_obelisks_in_Rome"
+  },
+  "wp_fountains_sp": {
+   "title": "Wikipedia, Fountains of St. Peter's Square : fontaine de Maderno (1612-1614) au nord, sur le site d'une fontaine de 1490 ; fontaine du Bernin achevée en 1677",
+   "url": "https://en.wikipedia.org/wiki/Fountains_of_St._Peter%27s_Square"
+  },
+  "columbia_fountains": {
+   "title": "Columbia, Mapping Gothic/Media Center : fontaine nord (Maderno) 1612-1614, fontaine sud (Bernin) 1675",
+   "url": "https://mcid.mcah.columbia.edu/work/w0002117"
+  },
+  "turismo_obelisk": {
+   "title": "Turismo Roma, obélisque du Vatican : 41°54'8.1\" N, 12°27'30.1\" E (diffère de Wikipedia)",
+   "url": "https://www.turismoroma.it/en/places/vatican-obelisk"
+  },
+  "corvinus_castel": {
+   "title": "Corvinus, Rome – Castel Sant'Angelo : plate-forme carrée d'environ 86 m, tambour d'environ 64 m, au moins 50 m de haut ; ange de Montelupo remplacé en 1752",
+   "url": "https://corvinus.nl/2016/06/01/rome-castel-santangelo/"
+  },
+  "ahs_castel": {
+   "title": "Ancient History Sites : base de 84 à 89 m sur 10 à 15 m, tambour de 64 m sur 20 m ; démolitions de 1628 pour de nouvelles fortifications",
+   "url": "https://www.ancient-history-sites.com/?p=15926"
+  },
+  "archeoroma_castel": {
+   "title": "Archeoroma : base de 89 m sur 15 m, tambour de 64 m sur 21 m ; bastions d'Alexandre VI ; en 1630 Urbain VIII détruit les défenses frontales et la tour Borgia et déplace l'entrée du sud vers l'est",
+   "url": "https://www.archeoroma.org/sites/castel-sant-angelo/"
+  },
+  "turismo_castel": {
+   "title": "Turismo Roma : Antonio da Sangallo l'Ancien construit pour Alexandre VI les quatre bastions et le fossé",
+   "url": "https://www.turismoroma.it/en/places/mausoleum-hadrian-saint-angel-castle"
+  },
+  "enc_castel": {
+   "title": "New Catholic Encyclopedia : bastions d'angle d'Alexandre VI ; sous Urbain VIII, fonderie et caserne",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/castel-sant-angelo"
+  },
+  "romeartlover_castel": {
+   "title": "Rome Art Lover (Vasi) : enceinte pentagonale de Pie IV (Laparelli), deux bastions le long du fleuve ; loggia de Paul III ; tour ronde d'Alexandre VI, loggia de Jules II",
+   "url": "https://romeartlover.it/Vasi20.htm"
+  },
+  "vasi_castel": {
+   "title": "Rome Art Lover (Vasi 86) : tour ronde d'Alexandre VI, loggia de Jules II ; entrée de 1628 déplacée",
+   "url": "https://www.romeartlover.it/Vasi86.html"
+  },
+  "speculum_castel": {
+   "title": "Speculum (Pollak) : reconfiguration pentagonale par Francesco Laparelli après les études d'Antonio da Sangallo le Jeune (1542-1546)",
+   "url": "https://speculum.lib.uchicago.edu/itinerary/pollak.html"
+  },
+  "wp_castel_angel": {
+   "title": "Wikipedia, Castel Sant'Angelo : ange original de Raffaello da Montelupo, bronze de Verschaffelt modelé en 1753",
+   "url": "https://en.wikipedia.org/wiki/Castel_Sant%27Angelo"
+  },
+  "wp_apostolic": {
+   "title": "Wikipedia, Apostolic Palace : 41,90361 / 12,45639 ; palais de Sixte V commencé le 30 avril 1589 ; loggias de Bramante décorées par Raphaël (52 scènes)",
+   "url": "https://en.wikipedia.org/wiki/Apostolic_Palace"
+  },
+  "brit_vatican": {
+   "title": "Britannica, Vatican Palace : Sixtine (Giovanni dei Dolci), cour du Belvédère et loggias de Bramante (troisième par Raphaël), appartements de Fontana à l'est de Saint-Damase, aile de la Bibliothèque, aile de Grégoire XIII",
+   "url": "https://www.britannica.com/topic/Vatican-palace"
+  },
+  "wp_belvedere": {
+   "title": "Wikipedia, Cortile del Belvedere : achevée par Pirro Ligorio pour Pie IV (1562-1565) ; aile de Sixte V (1585-1590) qui la coupe ; villa du Belvédère commencée en 1484",
+   "url": "https://en.wikipedia.org/wiki/Cortile_del_Belvedere"
+  },
+  "vatlib_history": {
+   "title": "Bibliothèque vaticane, histoire : nouveau bâtiment de Domenico Fontana pour Sixte V (1587-1589)",
+   "url": "https://www.vatlib.it/en/the-library/history-of-BAV.html"
+  },
+  "wp_belvedere_coords": {
+   "title": "Wikipedia : cour du Belvédère 41,90417 / 12,45472 ; musées du Vatican 41,90639 / 12,45444",
+   "url": "https://en.wikipedia.org/wiki/Cortile_del_Belvedere"
+  },
+  "spb_measures": {
+   "title": "Guide to St Peter's Basilica (2003), mesures : longueur intérieure 186,30 m, transept 137,85 m, nef et bas-côtés 58 m, nef de 25,7 m (23 m près de la croisée), voûte à 45,5 m, arcs de la coupole 44,8 × 23 m, 117,57 m jusqu'à la voûte du lanternon",
+   "url": "https://stpetersbasilica.info/Interior/Nave/Nave.htm"
+  },
+  "spb_tour": {
+   "title": "St. Peter's Basilica — A Virtual Tour : nef de 25,84 × 44,80 m, pilastres de 24,80 m, bas-côtés de 10,18 m (arcs de 22,90 m), arcades de 13 × 23 m, arcs de la coupole 44,80 × 23,70 m, portique de 71 × 13 × 20 m (1608-1612)",
+   "url": "http://www.stpetersbasilica.info/Docs/SPB-VirtualTour3.htm"
+  },
+  "vs_interior": {
+   "title": "État de la Cité du Vatican — intérieur de la basilique : 187 × 58 m, voûte de 46 m ; stucs dorés de la voûte de la nef en 1780 (Pie VI)",
+   "url": "http://www.vaticanstate.va/content/vaticanstate/en/monumenti/basilica-di-s-pietro/interno.paginate.1.html"
+  },
+  "spb_altar": {
+   "title": "Autel papal et baldaquin : autel de Clément VIII (1594) ; dais processionnel porté par quatre anges placé par Paul V ; colonnes du Bernin dévoilées le 29 juin 1627",
+   "url": "https://stpetersbasilica.info/Altars/PapalAltar/PapalAltar.htm"
+  },
+  "lavin_nave": {
+   "title": "I. Lavin, Bernini at St Peter's : baldaquins provisoires portés par des anges au-dessus de l'autel avant le Bernin",
+   "url": "https://stpetersbasilica.info/Docs/SPV/Bernini-at-StPeter's-1.htm"
+  },
+  "lavin_crossing": {
+   "title": "I. Lavin, Bernini and the Crossing of Saint Peter's : en 1606, Paul V transfère la Sainte Face, la Lance et le chef de saint André aux deux piliers vers l'abside",
+   "url": "https://albert.ias.edu/bitstreams/45ae31d6-bcc6-4235-a2b5-e88a7274c79e/download"
+  },
+  "brit_filarete": {
+   "title": "Britannica, Filarete : portes de bronze de la vieille basilique (1433-1445), posées dans la nouvelle en 1619",
+   "url": "https://www.britannica.com/biography/Filarete"
+  },
+  "time_doors": {
+   "title": "Time : la porte de Filarete flanquée de simples portes de chêne",
+   "url": "https://time.com/archive/6615687/art-the-door-of-death"
+  },
+  "ral_story": {
+   "title": "Rome Art Lover : Innocent X commande au Bernin le pavement de la nef et le décor des piliers ; chapelles Grégorienne et Clémentine (1601)",
+   "url": "https://romeartlover.it/Stpeterstory.html"
+  },
+  "romanchurches_sp": {
+   "title": "Roman Churches Wiki, San Pietro in Vaticano : la Navicella d'abord placée dans la nef au-dessus de l'entrée",
+   "url": "https://romanchurches.fandom.com/wiki/San_Pietro_in_Vaticano"
+  },
+  "romeartlover_vasi": {
+   "title": "Rome Art Lover (Vasi) : portique décoré des aigles et dragons de Paul V et de stucs de la vie de saint Pierre",
+   "url": "https://romeartlover.it/Vasi41.htm"
+  },
+  "spb_innocent": {
+   "title": "Guide to St Peter's Basilica, tombeau d'Innocent VIII : bronze des Pollaiuolo (1498), placé en 1621 dans le passage vers la chapelle suivante, côté intérieur ; figures interverties",
+   "url": "https://www.stpetersbasilica.info/Monuments/InnocentVIII/InnocentVIII.htm"
+  },
+  "spb_paul3": {
+   "title": "Guide to St Peter's Basilica, tombeau de Paul III : pape de bronze assis, Justice et Prudence ; Abondance et Paix perdues lors des transferts",
+   "url": "https://stpetersbasilica.info/Monuments/PaulIII/PaulIII.htm"
+  },
+  "spb_peter": {
+   "title": "Guide to St Peter's Basilica, statue de saint Pierre : contre le pilier de saint Longin ; socle d'albâtre de Marchionni (1757)",
+   "url": "https://stpetersbasilica.info/Statues/StPeter/StPeter.htm"
+  },
+  "mbt_peter": {
+   "title": "La statue de bronze de saint Pierre transférée par Paul V devant le pilier de saint Longin, côté nef",
+   "url": "https://michelangelobuonarrotietornato.com/2019/12/20/la-raffigurazione-piu-celebre-di-san-pietro/"
+  },
+  "mbt_pieta": {
+   "title": "Les déplacements de la Pietà : chœur de Sixte IV (1568), transept sud (1609), autel de la nouvelle chapelle du Chœur sous Urbain VIII (1626), chapelle du Crucifix (1749)",
+   "url": "https://michelangelobuonarrotietornato.com/2022/03/24/la-pieta-vaticana-e-i-diversi-spostamenti-nei-secoli/"
+  },
+  "spb_choir": {
+   "title": "Guide to St Peter's Basilica, chapelle du Chœur : autel consacré le 22 juillet 1626 ; deux orgues de Cerricola (1626) ; décoration achevée et chapelle consacrée en 1627",
+   "url": "https://stpetersbasilica.info/Altars/Choir/Choir.htm"
+  },
+  "spb_confessio": {
+   "title": "Guide to St Peter's Basilica, Confession : Maderno 1615-1617, balustrade, niche des pallium, bronzes de saint Pierre et saint Paul par Ambrogio Buonvicino ; lampes de Mattia De Rossi (plus tardives)",
+   "url": "https://stpetersbasilica.info/Confessio/Confessio.htm"
+  },
+  "spb_baptistery": {
+   "title": "Guide to St Peter's Basilica, Baptistère : le sarcophage de Probus sert de cuve baptismale jusqu'en 1694",
+   "url": "https://stpetersbasilica.info/Altars/Baptistery/Baptistery.htm"
+  },
+  "jesuits_pen": {
+   "title": "Society of Jesus : Pie V demande aux jésuites d'être les pénitenciers de Saint-Pierre (1569)",
+   "url": "https://www.jesuits.global/2025/05/12/the-jesuits-at-the-service-of-the-pope/"
+  },
+  "cath_curia": {
+   "title": "Catholic Encyclopedia, Roman Curia : pénitenciers mineurs de Saint-Pierre, jésuites jusqu'à Clément XIV, de différentes langues ; baguette traditionnelle",
+   "url": "https://www.catholic.com/encyclopedia/roman-curia"
+  },
+  "lae_wand": {
+   "title": "Liturgical Arts Journal, la virgula poenitentiaria (baguette des pénitenciers)",
+   "url": "https://www.liturgicalartsjournal.com/2022/02/lost-romanitas-virgula-poenitentiaria.html"
+  }
+ },
+ "river": {
+  "name": "Tevere (le Tibre)",
+  "ll": [
+   [
+    41.907,
+    12.474
+   ],
+   [
+    41.90496,
+    12.47432
+   ],
+   [
+    41.90278,
+    12.47111
+   ],
+   [
+    41.9018,
+    12.46645
+   ],
+   [
+    41.90111,
+    12.46417
+   ],
+   [
+    41.89972,
+    12.46333
+   ],
+   [
+    41.8975,
+    12.4632
+   ]
+  ],
+  "half_width": 45.0,
+  "bank": 14.0,
+  "water_y": -0.9,
+  "evidence": "documented",
+  "sources": [
+   "wp_bridges",
+   "wp_ponte"
+  ],
+  "note": "Axe du fleuve passant par les ponts modernes ; berges naturelles (pas de quais avant les années 1880). Largeur approximative."
+ },
+ "bridges": [
+  {
+   "name": "Ponte Sant'Angelo",
+   "ll": [
+    41.9018,
+    12.46645
+   ],
+   "length": 135.0,
+   "width": 11.0,
+   "axis": [
+    0.0,
+    1.0
+   ],
+   "evidence": "documented",
+   "sources": [
+    "wp_ponte",
+    "ah_ponte"
+   ],
+   "note": "Position, longueur (135 m) et 5 arches dont 3 romaines documentées. Statues de Pierre et Paul posées en 1534-1535 ; les anges du Bernin (1669) n'existent pas encore. Portées, hauteur du tablier et rampes déduites."
+  }
+ ],
+ "monuments": [
+  {
+   "name": "Castel Sant'Angelo",
+   "builder": "castel",
+   "ll": [
+    41.9031,
+    12.4663
+   ],
+   "base": 84.0,
+   "evidence": "documented",
+   "sources": [
+    "wp_castel"
+   ],
+   "note": "Position documentée ; volumes approximatifs (étape 3).",
+   "to": 1561
+  },
+  {
+   "name": "Castel Sant'Angelo (1626)",
+   "builder": "castel_1626",
+   "from": 1561,
+   "ll": [
+    41.9031,
+    12.4663
+   ],
+   "base": 84.0,
+   "enceinte": [
+    [
+     82,
+     66
+    ],
+    [
+     105,
+     -75
+    ],
+    [
+     0,
+     -130
+    ],
+    [
+     -105,
+     -75
+    ],
+    [
+     -75,
+     68
+    ]
+   ],
+   "enceinte_from": 1565,
+   "passetto_gap": [
+    -84,
+    -14
+   ],
+   "evidence": "documented",
+   "sources": [
+    "corvinus_castel",
+    "ahs_castel",
+    "archeoroma_castel",
+    "romeartlover_castel"
+   ],
+   "note": "Construit avec la boîte à outils ; détails en vue F3."
+  },
+  {
+   "name": "Passetto di Borgo",
+   "builder": "passetto",
+   "a": [
+    -818.0,
+    -44.66
+   ],
+   "b": [
+    -44.0,
+    -12.0
+   ],
+   "height": 10.0,
+   "evidence": "documented",
+   "sources": [
+    "wp_passetto"
+   ],
+   "note": "Longueur (env. 800 m) et point médian documentés ; tracé rectiligne approximatif."
+  },
+  {
+   "name": "Basilique Saint-Pierre (état de 1532)",
+   "builder": "st_peters_1532",
+   "altar_ll": [
+    41.90222,
+    12.45333
+   ],
+   "evidence": "inferred",
+   "sources": [
+    "alfarano_1590",
+    "heemskerck_1533",
+    "brewer_1891",
+    "lees_milne",
+    "wp_altar",
+    "wp_old_stpeters",
+    "brit_stpeters",
+    "spb_chrono",
+    "eng_piers"
+   ],
+   "note": "Reconstitution détaillée de l'état de juin 1532 (voir chaque élément en vue F3).",
+   "dims": {
+    "podium": 3.0
+   },
+   "to": 1606
+  },
+  {
+   "name": "Palais apostolique",
+   "builder": "vatican_palace",
+   "rect": [
+    -1000,
+    -60,
+    150,
+    100
+   ],
+   "sistine_ll": [
+    41.90306,
+    12.45444
+   ],
+   "evidence": "inferred",
+   "sources": [
+    "wp_sistine"
+   ],
+   "note": "Emprise et volumes approximatifs ; chapelle Sixtine positionnée par ses coordonnées.",
+   "to": 1589
+  },
+  {
+   "name": "Palais apostolique (1626)",
+   "builder": "vatican_palace_1626",
+   "from": 1589,
+   "sistine_ll": [
+    41.90306,
+    12.45444
+   ],
+   "evidence": "documented",
+   "sources": [
+    "wp_apostolic",
+    "brit_vatican",
+    "wp_belvedere",
+    "wp_sistine"
+   ],
+   "note": "Construit avec la boîte à outils ; détails en vue F3."
+  },
+  {
+   "name": "Basilique Saint-Pierre (achevée, consacrée en 1626)",
+   "builder": "st_peters_1626",
+   "from": 1614,
+   "altar_ll": [
+    41.90222,
+    12.45333
+   ],
+   "evidence": "documented",
+   "sources": [
+    "vat_facade",
+    "vat_dome",
+    "wondermondo",
+    "cec_dims",
+    "stpb_facade",
+    "cesi_dome"
+   ],
+   "note": "Construite avec la boîte à outils architecturale ; détails en vue F3."
+  },
+  {
+   "name": "Place devant Saint-Pierre (1626)",
+   "builder": "piazza_1626",
+   "from": 1614,
+   "obelisk_ll": [
+    41.90225,
+    12.45725
+   ],
+   "fountain": [
+    -805,
+    58
+   ],
+   "evidence": "documented",
+   "sources": [
+    "wp_obelisks",
+    "turismo_obelisk",
+    "wp_fountains_sp",
+    "columbia_fountains",
+    "stpb_square"
+   ]
+  }
+ ],
+ "reserve": [
+  {
+   "rect": [
+    -58,
+    -58,
+    116,
+    116
+   ]
+  },
+  {
+   "poly": [
+    [
+     -852,
+     -49
+    ],
+    [
+     -44,
+     -15.5
+    ],
+    [
+     -44,
+     -8.5
+    ],
+    [
+     -852,
+     -42
+    ]
+   ]
+  },
+  {
+   "rect": [
+    -1250,
+    -70,
+    340,
+    280
+   ]
+  },
+  {
+   "rect": [
+    -1005,
+    -70,
+    75,
+    112
+   ],
+   "from": 1589
+  },
+  {
+   "rect": [
+    -935,
+    -92,
+    117,
+    84
+   ],
+   "from": 1589
+  },
+  {
+   "rect": [
+    -1005,
+    -400,
+    90,
+    340
+   ],
+   "from": 1589
+  },
+  {
+   "rect": [
+    -822,
+    -52,
+    24,
+    26
+   ]
+  },
+  {
+   "rect": [
+    -930,
+    -8,
+    82,
+    40
+   ],
+   "from": 1589
+  },
+  {
+   "poly": [
+    [
+     82,
+     66
+    ],
+    [
+     105,
+     -75
+    ],
+    [
+     0,
+     -130
+    ],
+    [
+     -105,
+     -75
+    ],
+    [
+     -75,
+     68
+    ]
+   ],
+   "from": 1565
+  },
+  {
+   "rect": [
+    -1012,
+    -72,
+    172,
+    118
+   ],
+   "to": 1589
+  }
+ ],
+ "piazzas": [
+  {
+   "name": "Place du Château (piazza di Castello)",
+   "poly": [
+    [
+     -85,
+     64
+    ],
+    [
+     -25,
+     68
+    ],
+    [
+     5,
+     72
+    ],
+    [
+     5,
+     92
+    ],
+    [
+     -40,
+     104
+    ],
+    [
+     -85,
+     104
+    ]
+   ],
+   "evidence": "inferred",
+   "sources": [
+    "wp_borgo_vecchio"
+   ]
+  },
+  {
+   "name": "Piazza Scossacavalli",
+   "poly": [
+    [
+     -505,
+     70
+    ],
+    [
+     -432,
+     69
+    ],
+    [
+     -430,
+     101
+    ],
+    [
+     -505,
+     102
+    ]
+   ],
+   "evidence": "inferred",
+   "sources": [
+    "wp_borgo_nuovo",
+    "wp_convertendi"
+   ]
+  },
+  {
+   "name": "Place devant Saint-Pierre",
+   "poly": [
+    [
+     -912,
+     45
+    ],
+    [
+     -848,
+     42
+    ],
+    [
+     -846,
+     28
+    ],
+    [
+     -698,
+     28
+    ],
+    [
+     -698,
+     166
+    ],
+    [
+     -912,
+     166
+    ]
+   ],
+   "evidence": "inferred",
+   "sources": [
+    "stpb_square"
+   ],
+   "note": "Place d'avant le Bernin : forme et étendue déduites ; l'obélisque y est depuis 1586."
+  },
+  {
+   "name": "Piazza di Ponte",
+   "poly": [
+    [
+     -12,
+     205
+    ],
+    [
+     40,
+     205
+    ],
+    [
+     46,
+     252
+    ],
+    [
+     -8,
+     252
+    ]
+   ],
+   "evidence": "inferred",
+   "sources": [
+    "wp_ponte"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "name": "Rampe du pont",
+   "zone": "",
+   "ctrl": [
+    [
+     12,
+     76
+    ],
+    [
+     -20,
+     82
+    ],
+    [
+     -60,
+     85
+    ]
+   ],
+   "width": 10.0,
+   "frontage": false,
+   "evidence": "inferred",
+   "sources": [
+    "wp_ponte"
+   ]
+  },
+  {
+   "name": "Borgo Sant'Angelo",
+   "zone": "Borgo Sant'Angelo",
+   "width": 7.0,
+   "frontage": true,
+   "portico": 0.12,
+   "ctrl": [
+    [
+     -60,
+     85
+    ],
+    [
+     -105,
+     70
+    ],
+    [
+     -118,
+     20
+    ],
+    [
+     -128,
+     0
+    ],
+    [
+     -200,
+     -5.3
+    ],
+    [
+     -360,
+     -12.0
+    ],
+    [
+     -560,
+     -20.3
+    ],
+    [
+     -720,
+     -26.9
+    ],
+    [
+     -842,
+     -32
+    ],
+    [
+     -845,
+     10
+    ],
+    [
+     -850,
+     52
+    ]
+   ],
+   "evidence": "inferred",
+   "sources": [
+    "wp_borgo",
+    "wp_passetto"
+   ],
+   "note": "Via Sistina (Sixte IV, 1475), le long du Passetto."
+  },
+  {
+   "name": "Borgo Nuovo (via Alessandrina)",
+   "zone": "Borgo Nuovo (via Alessandrina)",
+   "width": 9.0,
+   "frontage": true,
+   "portico": 0.15,
+   "from": 1499,
+   "ctrl": [
+    [
+     -60,
+     85
+    ],
+    [
+     -120,
+     72
+    ],
+    [
+     -200,
+     70.9
+    ],
+    [
+     -360,
+     68.6
+    ],
+    [
+     -560,
+     65.8
+    ],
+    [
+     -720,
+     63.6
+    ],
+    [
+     -835,
+     62
+    ]
+   ],
+   "evidence": "documented",
+   "sources": [
+    "wp_borgo_nuovo"
+   ],
+   "note": "Rue droite ouverte par Alexandre VI (1499-1500). Point médian documenté."
+  },
+  {
+   "name": "Borgo Vecchio",
+   "zone": "Borgo Vecchio",
+   "width": 6.5,
+   "frontage": true,
+   "portico": 0.55,
+   "ctrl": [
+    [
+     -60,
+     85
+    ],
+    [
+     -120,
+     96
+    ],
+    [
+     -200,
+     99.5
+    ],
+    [
+     -300,
+     103
+    ],
+    [
+     -360,
+     103.7
+    ],
+    [
+     -470,
+     105
+    ],
+    [
+     -560,
+     104
+    ],
+    [
+     -650,
+     103
+    ],
+    [
+     -720,
+     101.1
+    ],
+    [
+     -840,
+     98
+    ]
+   ],
+   "evidence": "inferred",
+   "sources": [
+    "wp_borgo_vecchio"
+   ],
+   "note": "Ancienne via Sancta, vers l'escalier de Saint-Pierre ; tracé déduit."
+  },
+  {
+   "name": "Borgo Santo Spirito",
+   "zone": "Borgo Santo Spirito",
+   "width": 7.0,
+   "frontage": true,
+   "portico": 0.15,
+   "ctrl": [
+    [
+     -60,
+     85
+    ],
+    [
+     -100,
+     125
+    ],
+    [
+     -200,
+     150
+    ],
+    [
+     -315,
+     159
+    ],
+    [
+     -360,
+     161.4
+    ],
+    [
+     -450,
+     165
+    ],
+    [
+     -560,
+     152
+    ],
+    [
+     -680,
+     128
+    ],
+    [
+     -720,
+     122.7
+    ],
+    [
+     -840,
+     112
+    ]
+   ],
+   "evidence": "inferred",
+   "sources": [
+    "wp_bss"
+   ],
+   "note": "Point médian documenté (41.90167, 12.4625) ; tracé déduit."
+  },
+  {
+   "name": "Vicolo A",
+   "zone": "",
+   "width": 4.2,
+   "frontage": true,
+   "ctrl": [
+    [
+     -200,
+     -5.3
+    ],
+    [
+     -205,
+     30
+    ],
+    [
+     -200,
+     70.9
+    ],
+    [
+     -196,
+     85
+    ],
+    [
+     -200,
+     99.5
+    ],
+    [
+     -203,
+     125
+    ],
+    [
+     -200,
+     150
+    ]
+   ],
+   "evidence": "invented",
+   "sources": [
+    "typology"
+   ]
+  },
+  {
+   "name": "Vicolo B",
+   "zone": "",
+   "width": 4.2,
+   "frontage": true,
+   "ctrl": [
+    [
+     -360,
+     -12.0
+    ],
+    [
+     -355,
+     30
+    ],
+    [
+     -360,
+     68.6
+    ],
+    [
+     -364,
+     85
+    ],
+    [
+     -360,
+     103.7
+    ],
+    [
+     -357,
+     135
+    ],
+    [
+     -360,
+     161.4
+    ]
+   ],
+   "evidence": "invented",
+   "sources": [
+    "typology"
+   ]
+  },
+  {
+   "name": "Vicolo C",
+   "zone": "",
+   "width": 4.2,
+   "frontage": true,
+   "ctrl": [
+    [
+     -560,
+     -20.3
+    ],
+    [
+     -565,
+     25
+    ],
+    [
+     -560,
+     65.8
+    ],
+    [
+     -560,
+     104
+    ],
+    [
+     -558,
+     130
+    ],
+    [
+     -560,
+     152
+    ]
+   ],
+   "evidence": "invented",
+   "sources": [
+    "typology"
+   ]
+  },
+  {
+   "name": "Vicolo D",
+   "zone": "",
+   "width": 4.2,
+   "frontage": true,
+   "ctrl": [
+    [
+     -720,
+     -26.9
+    ],
+    [
+     -715,
+     20
+    ],
+    [
+     -720,
+     63.6
+    ],
+    [
+     -720,
+     101.1
+    ],
+    [
+     -722,
+     115
+    ],
+    [
+     -720,
+     122.7
+    ]
+   ],
+   "evidence": "invented",
+   "sources": [
+    "typology"
+   ]
+  },
+  {
+   "name": "Via dei Banchi",
+   "zone": "Via dei Banchi",
+   "width": 7.0,
+   "frontage": true,
+   "portico": 0.4,
+   "ctrl": [
+    [
+     12,
+     212
+    ],
+    [
+     16,
+     240
+    ],
+    [
+     22,
+     280
+    ],
+    [
+     35,
+     330
+    ],
+    [
+     45,
+     390
+    ],
+    [
+     52,
+     450
+    ]
+   ],
+   "evidence": "inferred",
+   "sources": [
+    "wp_ponte"
+   ],
+   "note": "Quartier des banquiers, au débouché du pont ; tracé déduit."
+  },
+  {
+   "name": "Via di Tor di Nona",
+   "zone": "Via di Tor di Nona",
+   "width": 5.5,
+   "frontage": true,
+   "ctrl": [
+    [
+     16,
+     240
+    ],
+    [
+     60,
+     212
+    ],
+    [
+     110,
+     188
+    ],
+    [
+     180,
+     158
+    ],
+    [
+     260,
+     122
+    ],
+    [
+     340,
+     85
+    ]
+   ],
+   "evidence": "inferred",
+   "sources": [
+    "wp_ponte"
+   ]
+  },
+  {
+   "name": "Vicolo E",
+   "zone": "",
+   "width": 4.2,
+   "frontage": true,
+   "ctrl": [
+    [
+     22,
+     280
+    ],
+    [
+     -30,
+     290
+    ],
+    [
+     -80,
+     300
+    ],
+    [
+     -120,
+     330
+    ]
+   ],
+   "evidence": "invented",
+   "sources": [
+    "typology"
+   ]
+  },
+  {
+   "name": "Vicolo F",
+   "zone": "",
+   "width": 4.2,
+   "frontage": true,
+   "ctrl": [
+    [
+     35,
+     330
+    ],
+    [
+     100,
+     320
+    ],
+    [
+     170,
+     300
+    ],
+    [
+     240,
+     270
+    ]
+   ],
+   "evidence": "invented",
+   "sources": [
+    "typology"
+   ]
+  },
+  {
+   "name": "Vicolo G",
+   "zone": "",
+   "width": 4.2,
+   "frontage": true,
+   "ctrl": [
+    [
+     110,
+     188
+    ],
+    [
+     120,
+     240
+    ],
+    [
+     100,
+     320
+    ]
+   ],
+   "evidence": "invented",
+   "sources": [
+    "typology"
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "name": "Palais du cardinal Domenico della Rovere",
+   "c": [
+    -470,
+    132
+   ],
+   "size": [
+    46,
+    30
+   ],
+   "angle": 0.0,
+   "floors": 3,
+   "style": "plaster",
+   "color": "e8d4a8",
+   "door_side": 0,
+   "from": 1480,
+   "evidence": "inferred",
+   "sources": [
+    "wp_bss"
+   ],
+   "note": "Documenté au nord du Borgo Santo Spirito, façade sur la piazza Scossacavalli ; dimensions approximatives."
+  },
+  {
+   "name": "Palais du cardinal Castellesi (futur Torlonia)",
+   "ll": [
+    41.902476,
+    12.46117
+   ],
+   "offset": [
+    0,
+    -24
+   ],
+   "size": [
+    38,
+    28
+   ],
+   "angle": 0.0,
+   "floors": 3,
+   "style": "ashlar",
+   "color": "d8ccb4",
+   "door_side": 1,
+   "from": 1496,
+   "evidence": "documented",
+   "sources": [
+    "wp_torlonia"
+   ],
+   "note": "Position documentée ; volumes approximatifs."
+  },
+  {
+   "name": "Palazzo Caprini (maison de Raphaël)",
+   "c": [
+    -520,
+    82
+   ],
+   "size": [
+    22,
+    16
+   ],
+   "angle": 0.0,
+   "floors": 3,
+   "style": "ashlar",
+   "color": "d2c6ae",
+   "door_side": 0,
+   "from": 1510,
+   "evidence": "inferred",
+   "sources": [
+    "wp_caprini",
+    "wp_convertendi"
+   ],
+   "note": "Coin nord-ouest de la piazza Scossacavalli ; dimensions approximatives."
+  },
+  {
+   "name": "San Giacomo a Scossacavalli",
+   "c": [
+    -422,
+    86
+   ],
+   "size": [
+    12,
+    18
+   ],
+   "angle": 0.0,
+   "floors": 3,
+   "style": "ashlar",
+   "color": "c8bda4",
+   "door_side": 2,
+   "windows": false,
+   "evidence": "inferred",
+   "sources": [
+    "wp_borgo_vecchio"
+   ]
+  },
+  {
+   "name": "Santa Maria in Traspontina (ancienne église)",
+   "c": [
+    -125,
+    40
+   ],
+   "size": [
+    14,
+    24
+   ],
+   "angle": 0.0,
+   "floors": 3,
+   "style": "ashlar",
+   "color": "c8bda4",
+   "door_side": 1,
+   "windows": false,
+   "to": 1564,
+   "evidence": "inferred",
+   "sources": [
+    "wp_borgo"
+   ],
+   "note": "Église voisine du Castel, démolie en 1564 ; position déduite."
+  },
+  {
+   "name": "Hôpital de Santo Spirito (Corsia Sistina)",
+   "c": [
+    -360,
+    182
+   ],
+   "size": [
+    120,
+    14
+   ],
+   "angle": 0.04,
+   "floors": 2,
+   "style": "plaster",
+   "color": "c2a878",
+   "door_side": 0,
+   "lantern": true,
+   "from": 1475,
+   "evidence": "documented",
+   "sources": [
+    "wp_santo_spirito"
+   ],
+   "note": "Complexe documenté (coordonnées) ; volumes approximatifs."
+  },
+  {
+   "name": "Santo Spirito in Sassia (église)",
+   "c": [
+    -445,
+    193
+   ],
+   "size": [
+    14,
+    30
+   ],
+   "angle": 0.0,
+   "floors": 3,
+   "style": "plaster",
+   "color": "d6c3a0",
+   "door_side": 0,
+   "windows": false,
+   "evidence": "inferred",
+   "sources": [
+    "wp_santo_spirito"
+   ],
+   "note": "Église reconstruite en 1538-1545 : en 1532, l'église antérieure (aspect inconnu ici)."
+  },
+  {
+   "name": "Tor di Nona",
+   "c": [
+    150,
+    195
+   ],
+   "size": [
+    12,
+    12
+   ],
+   "angle": 0.25,
+   "floors": 5,
+   "style": "ashlar",
+   "color": "bdb199",
+   "door_side": 0,
+   "windows": false,
+   "evidence": "inferred",
+   "sources": [
+    "wp_ponte"
+   ],
+   "note": "Tour-prison sur la rive gauche près du pont ; position déduite."
+  },
+  {
+   "name": "Meta Romuli (pyramide antique)",
+   "builder": "pyramid",
+   "c": [
+    -310,
+    62
+   ],
+   "size": [
+    15,
+    15
+   ],
+   "height": 22,
+   "to": 1499,
+   "evidence": "inferred",
+   "sources": [
+    "wp_borgo_nuovo"
+   ],
+   "note": "Sur le tracé de la future via Alessandrina, au tiers de sa longueur depuis le Tibre ; détruite en 1499 pour l'ouvrir."
+  }
+ ],
+ "regions": {
+  "infill": [
+   {
+    "rect": [
+     -850,
+     -45,
+     800,
+     215
+    ],
+    "attempts": 14000
+   },
+   {
+    "rect": [
+     -700,
+     160,
+     520,
+     170
+    ],
+    "attempts": 3500
+   },
+   {
+    "rect": [
+     -150,
+     200,
+     600,
+     450
+    ],
+    "attempts": 9000
+   }
+  ],
+  "fringe": [
+   {
+    "rect": [
+     -840,
+     -210,
+     780,
+     150
+    ],
+    "gardens": 12,
+    "farms": 10,
+    "attempts": 600
+   },
+   {
+    "rect": [
+     -900,
+     200,
+     400,
+     300
+    ],
+    "gardens": 8,
+    "farms": 6,
+    "attempts": 500
+   }
+  ]
+ },
+ "typology": {
+  "floors_core": [
+   0.08,
+   0.44,
+   0.38,
+   0.1
+  ],
+  "floors_edge": [
+   0.4,
+   0.5,
+   0.1
+  ],
+  "ground_h": [
+   3.7,
+   4.7
+  ],
+  "upper_h": [
+   2.9,
+   3.6
+  ],
+  "roof_pitch_deg": [
+   16,
+   30
+  ],
+  "evidence": "inferred",
+  "sources": [
+   "typology"
+  ],
+  "note": "Maisons à étages bas, enduits colorés, soubassement de pierre, portiques sur les rues commerçantes, maisons-tours rares."
+ },
+ "lamps": {
+  "points": [
+   [
+    -55,
+    0,
+    92
+   ],
+   [
+    -470,
+    0,
+    72
+   ],
+   [
+    -872,
+    0,
+    58
+   ],
+   [
+    -872,
+    0,
+    136
+   ],
+   [
+    8,
+    0,
+    216
+   ],
+   [
+    -846,
+    0,
+    -30
+   ],
+   [
+    -360,
+    0,
+    168
+   ]
+  ],
+  "note": "Pas d'éclairage public au XVIe siècle : quelques lanternes aux portes et places (inventé, pour la jouabilité de nuit)."
+ },
+ "zones": [
+  {
+   "name": "Cour du Belvédère",
+   "rect": [
+    -1000,
+    -400,
+    80,
+    334
+   ]
+  },
+  {
+   "name": "Passetto di Borgo",
+   "poly": [
+    [
+     -852,
+     -49
+    ],
+    [
+     -44,
+     -15.5
+    ],
+    [
+     -44,
+     -8.5
+    ],
+    [
+     -852,
+     -42
+    ]
+   ],
+   "min_y": 2.0
+  },
+  {
+   "name": "Castel Sant'Angelo",
+   "rect": [
+    -58,
+    -58,
+    116,
+    116
+   ]
+  },
+  {
+   "name": "Ponte Sant'Angelo",
+   "rect": [
+    5,
+    76,
+    15,
+    136
+   ]
+  },
+  {
+   "name": "Basilique Saint-Pierre",
+   "rect": [
+    -1150,
+    22,
+    238,
+    152
+   ]
+  },
+  {
+   "name": "Palais apostolique",
+   "rect": [
+    -1005,
+    -92,
+    190,
+    100
+   ]
+  },
+  {
+   "name": "Piazza Scossacavalli",
+   "rect": [
+    -505,
+    69,
+    75,
+    33
+   ]
+  },
+  {
+   "name": "Place devant Saint-Pierre",
+   "rect": [
+    -912,
+    28,
+    214,
+    138
+   ]
+  },
+  {
+   "name": "Ospedale di Santo Spirito",
+   "rect": [
+    -425,
+    172,
+    130,
+    22
+   ]
+  },
+  {
+   "name": "Piazza di Ponte",
+   "rect": [
+    -12,
+    205,
+    58,
+    47
+   ]
+  },
+  {
+   "name": "Rione Ponte",
+   "rect": [
+    -200,
+    160,
+    700,
+    500
+   ]
+  },
+  {
+   "name": "Il Borgo",
+   "rect": [
+    -900,
+    -60,
+    900,
+    260
+   ]
+  }
+ ],
+ "graph_links": [
+  [
+   [
+    -850,
+    52
+   ],
+   [
+    -834,
+    72
+   ],
+   [
+    -830,
+    98
+   ]
+  ],
+  [
+   [
+    -840,
+    98
+   ],
+   [
+    -830,
+    98
+   ]
+  ],
+  [
+   [
+    -840,
+    112
+   ],
+   [
+    -830,
+    98
+   ]
+  ],
+  [
+   [
+    -835,
+    62
+   ],
+   [
+    -834,
+    72
+   ]
+  ],
+  [
+   [
+    -818,
+    -31.0
+   ],
+   [
+    -816,
+    -44.6
+   ]
+  ]
+ ],
+ "points": {
+  "spawn": [
+   14,
+   1.0,
+   236
+  ],
+  "respawn": [
+   -45,
+   0.5,
+   90
+  ],
+  "contact": [
+   -832,
+   0,
+   50
+  ],
+  "banker": [
+   24,
+   0,
+   285
+  ],
+  "bank_1": [
+   -72,
+   0,
+   116
+  ],
+  "bank_2": [
+   -150,
+   0,
+   143
+  ],
+  "bank_3": [
+   -110,
+   -1.2,
+   138
+  ],
+  "passetto_ramp": [
+   -816,
+   0,
+   -44.6
+  ],
+  "passetto_castel": [
+   -60,
+   10.0,
+   -12.6
+  ],
+  "target_spawn": [
+   -560,
+   0.3,
+   152
+  ],
+  "stable": [
+   -826,
+   0,
+   128
+  ],
+  "scossacavalli": [
+   -468,
+   0,
+   86
+  ],
+  "bridge_mid": [
+   12,
+   10.6,
+   144
+  ],
+  "east_bank": [
+   16,
+   0,
+   232
+  ],
+  "horses": [
+   [
+    -822,
+    0,
+    104
+   ],
+   [
+    -600,
+    0,
+    64.5
+   ],
+   [
+    -300,
+    0,
+    103
+   ],
+   [
+    -50,
+    0,
+    92
+   ],
+   [
+    -845,
+    0,
+    25
+   ]
+  ],
+  "spawn_yaw": 0.0
+ }
+}

@@ -1,0 +1,137 @@
+# Personnages à fabriquer avec AssetFurnace pour peupler Saint-Pierre et le Borgo (Rome, 1626).
+# Chaque `id` correspond à un rôle du jeu (scripts/monuments/st_peters_1626_people.gd, constante CAST) :
+# une fois le personnage assemblé dans res://characters/<id>/ (forge.py ingest), il remplace automatiquement
+# les figurants en primitives de ce rôle qui sont debout ou en marche. Les figurants à genoux ou assis restent en
+# primitives tant que les personnages n'ont pas de mouvement « à genoux » ou « assis ».
+# Déjà fait : carpentiere (ouvrier de la Fabbrica di San Pietro), religieuse (personnage principal).
+#
+# Rome est alors dans la sphère espagnole : noir des gens aisés, col rabattu de lin blanc ; chapeaux de feutre à
+# larges bords ; femmes la tête couverte à l'église. Compromis de rigging appliqués (voir le skill) : soutanes et
+# robes à mi-mollet ou à la cheville, rien dans les mains, pas de cape sur les bras.
+characters:
+  - id: prete
+    gender: homme
+    age: 50
+    role: "prêtre disant la messe (fête de la Dédicace, 18 novembre : ornements blancs)"
+    role_en: Roman Catholic priest vested for Mass
+    culture_en: Rome, Papal States
+    year: 1626
+    class_en: clergy
+    build: medium build, tonsured grey hair, clean-shaven
+    outfit_en: >-
+      white linen alb ending at the ankles, white silk chasuble embroidered with gold, wide and stiff,
+      falling to the knees front and back and open at the sides so the arms are free, embroidered white stole,
+      white amice at the neck, plain black leather shoes
+    accessories_en: [white maniple on the left forearm]
+
+  - id: canonico
+    gender: homme
+    age: 60
+    role: chanoine de Saint-Pierre en habit de chœur
+    role_en: canon of Saint Peter's Basilica in choir dress
+    culture_en: Rome, Papal States
+    year: 1626
+    class_en: high clergy
+    build: heavy-set, white hair, clean-shaven
+    outfit_en: >-
+      black wool cassock ending at the ankles, knee-length white linen rochet with fitted sleeves to the wrist,
+      short black silk shoulder cape (mozzetta) closed at the front, black four-cornered biretta, black leather shoes
+    accessories_en: []
+
+  - id: chierico
+    gender: homme
+    age: 14
+    role: clerc servant de messe
+    role_en: altar server
+    culture_en: Rome, Papal States
+    year: 1626
+    class_en: young cleric
+    build: slim boy, short brown hair
+    outfit_en: >-
+      red wool cassock ending at the ankles, short white linen surplice (cotta) to the hips with wide sleeves
+      ending at the wrist, black leather shoes
+    accessories_en: []
+
+  - id: gesuita
+    gender: homme
+    age: 45
+    role: pénitencier jésuite de la basilique
+    role_en: Jesuit priest, confessor of Saint Peter's
+    culture_en: Rome, Papal States
+    year: 1626
+    class_en: clergy
+    build: thin, short dark beard
+    outfit_en: >-
+      plain black wool Jesuit cassock with a high collar, closed at the front and ending at the ankles,
+      black cloth sash at the waist, black three-cornered biretta, black leather shoes
+    accessories_en: [rosary hanging from the sash]
+
+  - id: pellegrino
+    gender: homme
+    age: 35
+    role: pèlerin
+    role_en: pilgrim on the way to Rome
+    culture_en: Italy
+    year: 1626
+    class_en: commoner traveller
+    build: lean, weathered face, short brown beard
+    outfit_en: >-
+      knee-length brown wool tunic belted with a cord, short brown leather shoulder cape (sanrocchino) stitched with
+      scallop shells, wide-brimmed brown felt hat with a scallop shell on the front, grey wool hose, worn leather shoes
+    accessories_en: [dried gourd water flask on the belt, small leather satchel]
+
+  - id: popolano
+    gender: homme
+    age: 40
+    role: Romain du peuple
+    role_en: Roman working man
+    culture_en: Rome, Papal States
+    year: 1626
+    class_en: commoner
+    build: stocky, black hair, moustache
+    outfit_en: >-
+      undyed linen shirt, brown wool doublet buttoned at the front, loose knee-length dark wool breeches,
+      grey wool stockings, plain leather shoes with a strap
+    accessories_en: [leather belt, small purse]
+
+  - id: popolana
+    gender: femme
+    age: 35
+    role: Romaine du peuple, à l'église
+    role_en: Roman working woman going to church
+    culture_en: Rome, Papal States
+    year: 1626
+    class_en: commoner
+    build: sturdy, dark hair under the veil
+    outfit_en: >-
+      white linen chemise, dark red wool laced bodice, dark brown wool skirt ending at the ankles, linen apron,
+      large white linen veil covering the head and shoulders, plain leather shoes
+    accessories_en: [rosary at the waist]
+
+  - id: gentiluomo
+    gender: homme
+    age: 38
+    role: gentilhomme romain
+    role_en: Roman gentleman
+    culture_en: Rome, Papal States, Spanish fashion
+    year: 1626
+    class_en: minor nobility
+    build: slim, pointed dark beard, upturned moustache
+    outfit_en: >-
+      black silk doublet with a row of small buttons and a plain white linen falling collar, black knee-length
+      breeches, black silk stockings, black leather shoes with rosettes, wide-brimmed black felt hat
+    accessories_en: [sheathed rapier on a leather hanger at the left hip, leather gloves tucked in the belt]
+
+  - id: mendicante
+    gender: homme
+    age: 60
+    role: mendiant
+    role_en: beggar
+    culture_en: Rome, Papal States
+    year: 1626
+    class_en: destitute
+    build: thin, unkempt grey beard
+    outfit_en: >-
+      torn and patched grey-brown wool tunic to the knees, ragged linen shirt, bare legs with cloth foot wrappings,
+      shapeless wool hood
+    accessories_en: [small wooden bowl hanging from a cord at the belt]

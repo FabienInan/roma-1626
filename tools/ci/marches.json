@@ -1,0 +1,5 @@
+[
+ {"nom": "place vers nef de Saint-Pierre (porte de Filarete)", "repere": "st_peters_1626", "depart": [150, 1.6, 0.3], "vitesse": [-5, 0, 0], "images": 1700, "but": {"axe": "x", "max": 24}},
+ {"nom": "bas-côté sud de Saint-Pierre", "repere": "st_peters_1626", "depart": [115, 1.6, 24.0], "vitesse": [-5, 0, 0], "images": 1000, "but": {"axe": "x", "max": 48}},
+ {"nom": "transept nord de Saint-Pierre", "repere": "st_peters_1626", "depart": [0, 1.6, -15], "vitesse": [0, 0, -5], "images": 900, "but": {"axe": "z", "max": -55}}
+]

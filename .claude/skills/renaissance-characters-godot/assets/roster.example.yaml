@@ -1,0 +1,51 @@
+# Roster des personnages. Une entrée = un personnage.
+# Champs en anglais (_en) = ceux qui servent au prompt d'image ; Claude les rédige à partir
+# de references/costumes-renaissance.md. Les champs français sont là pour vous.
+#
+# Obligatoire : id (minuscules/chiffres/_), gender (homme|femme), et outfit_en (ou prompt_override).
+characters:
+  - id: marchand_florence
+    gender: homme
+    age: 45
+    role: marchand de draps
+    role_en: wealthy cloth merchant
+    culture_en: Florence, Italy
+    year: 1500
+    social_class: bourgeoisie aisée
+    class_en: wealthy merchant
+    build: stocky, short dark hair, clean-shaven
+    outfit_en: >-
+      dark red wool doublet with slashed sleeves showing the white linen shirt beneath,
+      black wool hose, round-toed leather shoes, dark wool flat cap (berretta),
+      knee-length black over-gown left open at the front
+    accessories_en: [leather belt, small leather purse, sheathed dagger on the belt]
+    height_m: 1.70
+
+  - id: paysanne_loire
+    gender: femme
+    age: 30
+    role: paysanne
+    role_en: peasant woman
+    culture_en: Loire valley, France
+    year: 1520
+    class_en: peasant
+    build: sturdy, light brown hair tied back
+    # Compromis pour le rigging : l'ourlet s'arrête à mi-mollet (voir SKILL.md, « robes longues »).
+    outfit_en: >-
+      undyed linen chemise with rolled sleeves, russet wool laced bodice, brown wool skirt
+      ending at mid-calf, white linen coif, plain leather shoes
+    accessories_en: [leather belt, small linen pouch]
+
+  - id: lansquenet_allemand
+    gender: homme
+    age: 28
+    role: mercenaire lansquenet
+    role_en: landsknecht mercenary
+    culture_en: southern Germany
+    year: 1525
+    class_en: mercenary soldier
+    build: lean, stubble beard
+    outfit_en: >-
+      doublet with heavily slashed and puffed sleeves in red and yellow, slashed knee-length hose,
+      wide flat beret with a large feather, broad round-toed leather shoes
+    accessories_en: [wide leather belt, sheathed short sword (Katzbalger) on the belt]

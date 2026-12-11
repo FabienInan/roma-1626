@@ -1,0 +1,16 @@
+# Godot : cache d'import et exports (les fichiers .import sont versionnés)
+.godot/
+*.translation
+export/
+builds/
+# Vérification
+ci_out/
+# Atelier AssetFurnace : configuration et état propres au Mac
+tools/assetfurnace/config.yaml
+tools/assetfurnace/build/
+# Divers
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+.lfs-ids
