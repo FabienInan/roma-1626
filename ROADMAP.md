@@ -51,3 +51,4 @@ Tout se passe dans la carte actuelle (Borgo, Vatican, Passetto), sauf le couvent
 | C2 | prête | Chanoines du Chœur presque cachés par leurs pupitres (figurants assis trop bas) | |
 | C3 | décision | Lumière intérieure de Saint-Pierre à valider sur le Mac (le nuage n'a pas de GPU) | test du propriétaire |
 | C4 | prête | Rôles à genoux ou assis : les personnages AssetFurnace n'ont que des mouvements debout ; voir si l'atelier peut produire une pose à genoux | atelier du Mac |
+| C5 | prête | Borgo 1626 : ajouter au paquet de ville Santa Maria in Traspontina reconstruite (l'ancienne église est marquée `to` 1564, aucune nouvelle n'est modélisée) ; vérifier la date et les sources avant d'ajouter | chantier |

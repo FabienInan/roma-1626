@@ -72,6 +72,13 @@ scripts/main.gd             assemblage + population dynamique
 
 ## Ancien plan du Borgo (version 1497, remplacée)
 
+> **Section historique, fausse pour 1626. Ne pas s'y fier.** Elle décrit le Borgo vers 1497, état abandonné.
+> Le jeu se passe en **novembre 1626** (`meta.year` = 1626,88 dans `city.json`). En 1626 :
+> la via Alessandrina (Borgo Nuovo, 1499-1500) existe, et le bloc bâti entre elle et le Borgo Vecchio (la « spina »,
+> rasée en 1936-1950) aussi ; la Meta Romuli a disparu ; Santa Maria in Traspontina est la nouvelle église
+> (l'ancienne est démolie en 1564, la reconstruction date de la fin du XVIᵉ siècle : **à ajouter au paquet de ville**).
+> Les éléments datés du paquet de ville (`from` / `to`) sont filtrés par l'année : les règles ci-dessous s'y appliquent déjà.
+
 Ce que le plan respecte (sources : articles Wikipedia « Borgo », « Borgo Vecchio », « Borgo Nuovo », « Piazza Scossacavalli »,
 « Palazzo dei Convertendi ») :
 
@@ -125,7 +132,7 @@ Scripts : `scripts/engine/city_pack.gd` (lecture, conversion des coordonnées, f
 `scripts/engine/city_generator.gd` (rues, places, édifices connus, maisons, murs, jardins), `scripts/world_builder.gd`
 (terrain et lit du fleuve, pont, monuments, graphe de navigation, zones, vue des preuves).
 
-### Ce qui est documenté pour 1532
+### Ce qui est documenté pour 1532 (état historique du moteur, pas celui du jeu)
 - Positions du Castel, du pont (135 m, 5 arches), du Passetto, de l'autel de Saint-Pierre, des ponts qui fixent le cours du Tibre,
   de Santo Spirito, du palais Castellesi (Torlonia), du point médian de la via Alessandrina et du Borgo Santo Spirito.
 - Via Alessandrina (Borgo Nuovo) ouverte en 1499-1500, Meta Romuli détruite en 1499 (elle disparaît grâce à sa date `to`).
