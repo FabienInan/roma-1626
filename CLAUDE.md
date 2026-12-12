@@ -45,6 +45,11 @@ construit (aucun décor modelé à la main, sauf les personnages AssetFurnace et
 - Ne pas modifier `project.godot` ni les réglages d'import sans le dire dans la pull request.
 - Budget de performance : signaler dans la pull request toute hausse de plus de 100 000 triangles ou de plus de
   20 personnages animés ; Saint-Pierre compte aujourd'hui environ 1,24 million de triangles (extérieur et intérieur).
+- **Rendu photoréaliste** (objectif du projet, détail dans `docs/rendu.md`) : toute fonction de rendu coûteuse (plus de
+  1 ms de GPU) se range derrière un niveau de qualité (touche F2) ; le niveau par défaut ne change pas sans accord du
+  propriétaire (D3) ; le budget GPU est de 14,5 ms par image. Le nuage n'a pas de carte graphique : une séance de rendu
+  ne juge jamais la lumière ni les matériaux sur ses captures et écrit dans sa pull request une section « À valider sur
+  le Mac ». Le réalisme visuel n'ajoute aucun élément inventé (décision G5).
 
 ## Vérification (obligatoire avant toute pull request)
 

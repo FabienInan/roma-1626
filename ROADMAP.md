@@ -29,6 +29,20 @@ Tout se passe dans la carte actuelle (Borgo, Vatican, Passetto), sauf le couvent
 | T11 | prête | lieu | Prologue : intérieur du couvent Sant'Apollinare (atteint par une porte) et scène de la lettre | T2, T3, T4 | la partie commence par la lettre et mène au jour 1 | |
 | T12 | prête | pilotage | Tranche jouée de bout en bout : relecture complète, liste des défauts, test du propriétaire sur le Mac | T7 à T11 | compte rendu dans `JOURNAL.md` et défauts ajoutés ici | |
 
+## Piste rendu photoréaliste (en parallèle de la tranche 1)
+
+Consigne détaillée, état actuel et contraintes : `docs/rendu.md`. Ces tâches ne dépendent pas de D1 : la séance de
+chantier les prend quand aucune tâche de la tranche 1 n'est prenable (par exemple tant que D1 est en attente). Le
+propriétaire peut les remonter ou les descendre à tout moment.
+
+| Id | Statut | Famille | Tâche | Dépend de | Fini quand | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| R1 | prête | système | Module de rendu `RenderQuality` : quatre niveaux (Bas, Moyen, Élevé, Photo), F2, niveau mémorisé, exposition automatique bornée, FSR 2 avec résolution adaptative (budget GPU 14,5 ms), anisotrope 8x et 16x, affichage dans F4 | — | `tools/ci/rendu.tscn` ajouté à `run.sh` et passe ; section « À valider sur le Mac » dans la pull request | niveau par défaut inchangé (Moyen) ; voir `docs/rendu.md` |
+| R2 | décision | système | Mesures sur le Mac : le propriétaire relève F4 et F5 aux trois points de référence pour chaque niveau et remplit le tableau de `docs/rendu.md` | R1 | tableau rempli ; D3 tranché | attend le propriétaire |
+| R3 | prête | système | Audit des matériaux : rugosité, relief et reflets de chaque famille de shaders (façades, toits, pavés, pierre, travertin, marbre) ; constantes nommées et réglables | R1 | tableau avant/après par famille ; captures de comparaison ; « À valider sur le Mac » rempli | jugement visuel sur le Mac |
+| R4 | prête | lieu | Lumière intérieure de Saint-Pierre : sondes et lumières d'appoint contre SDFGI et exposition automatique ; fait avancer C3 | R1 | choix documenté dans `docs/decisions.md` ; « À valider sur le Mac » rempli | |
+| R5 | prête | système | Performances de fond : niveaux de détail des maillages, portée de visibilité du petit mobilier et des figurants dans la basilique (1,24 million de triangles) | — | triangles et appels de rendu avant/après dans la pull request ; `run.sh` passe | |
+
 ## Plus tard (à planifier après la tranche 1)
 
 | Id | Famille | Tâche | Notes |

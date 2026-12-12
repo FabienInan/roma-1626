@@ -13,10 +13,15 @@ Le jeu se construit par séances de travail d'agents, chacune livrée en pull re
 - `docs/decisions.md` : arbitrages tranchés et décisions en attente (D1 d'abord) ;
 - `ROADMAP.md` : tâches ; `JOURNAL.md` : historique ;
 - `docs/scenario.md` et `docs/scenes/` : le scénario « Les Secrets du Conclave » et sa découpe ;
+- `docs/rendu.md` : l'objectif de **rendu photoréaliste** à performances raisonnables, l'état actuel et la consigne ;
 - `docs/agents/` : consignes de chaque agent et des tâches planifiées.
 
 Vérification : `tools/ci/run.sh` (télécharge Godot 4.4.1 au premier lancement ; captures si `xvfb-run` est
 présent). GitHub Actions la relance sur chaque pull request.
+
+**Objectif visuel** : un rendu photoréaliste de la Rome de 1626 (lumière, matériaux, atmosphère) qui tient 60 images
+par seconde sur le Mac du propriétaire. Qualité réglable en jeu avec **F2** (Bas, Moyen, Élevé ; un niveau Photo est
+prévu), détail des performances avec **F4**, diagnostic effet par effet avec **F5**. Voir `docs/rendu.md`.
 
 Les fichiers 3D, images et sons sont dans Git LFS : installer `git lfs` avant de cloner ou de pousser.
 

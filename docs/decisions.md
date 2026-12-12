@@ -28,6 +28,15 @@ Borgo et du rione Ponte, ou les traiter comme des intérieurs atteints par une p
 
 Décision : _à remplir_.
 
+### D3 — Machine de référence et cible de performance du rendu
+
+Le rendu photoréaliste (`docs/rendu.md`) se règle sur une machine de référence. Proposition par défaut : le Mac du
+propriétaire, **60 images par seconde** au niveau recommandé, budget GPU de 14,5 ms par image, niveau par défaut
+« Moyen ». À préciser : modèle du Mac et mémoire, résolution de jeu visée, niveau que le propriétaire veut par défaut
+(Moyen, Élevé ou Photo) une fois les mesures de R2 connues.
+
+Décision : _à remplir par le propriétaire_ (machine, cible, niveau par défaut, date).
+
 ## Tranchées
 
 ### Règles générales
@@ -38,6 +47,7 @@ Décision : _à remplir_.
 | G2 | Le terrain du jeu est à y = 0 : pas de fosse plus profonde que 1,45 m | contrainte technique du monde |
 | G3 | Figurants : typologie, jamais des personnes documentées | aucune source sur qui était là tel jour |
 | G4 | Personnages fabriqués uniquement sur le Mac (AssetFurnace) | AssetFurnace demande le GPU du Mac |
+| G5 | Le rendu photoréaliste ne change jamais le contenu historique : les niveaux de preuve de la vue F3 restent la seule vérité sur ce qui est documenté, et le réalisme visuel ne justifie aucun ajout inventé | un bel éclairage ne rend pas un élément plus vrai |
 
 ### Saint-Pierre au 18 novembre 1626 (jour de la consécration)
 

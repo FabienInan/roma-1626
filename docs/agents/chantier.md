@@ -11,7 +11,8 @@ Personne ne regarde pendant la séance : ne pose pas de question en cours de rou
   pull request « séance sans production : revue en attente » seulement s'il n'y en a pas déjà une ouverte, sinon rien.
 
 ## 2. Choisir
-- La première tâche `prête` dont toutes les dépendances sont `fusionnée`. Aucune ? Une tâche de `Corrections connues`
+- La première tâche `prête` dont toutes les dépendances sont `fusionnée`, dans l'ordre du fichier (la tranche 1, puis la
+  piste rendu `R1`…`R5`, dont la consigne est `docs/rendu.md`). Aucune ? Une tâche de `Corrections connues`
   au statut `prête`. Toujours rien ? Arrêt (ligne dans le journal comme ci-dessus).
 - Passer la tâche à `en cours` dans ta branche `seance/<AAAA-MM-JJ>-<id>`.
 

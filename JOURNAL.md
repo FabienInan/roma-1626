@@ -19,3 +19,4 @@ Une ligne par séance, la plus récente en bas. Format :
 ## Séances
 
 <!-- Les séances ajoutent leurs lignes ici. -->
+- 2026-12-12 · session interactive · consigne « rendu photoréaliste » : `docs/rendu.md`, piste R1 à R5 dans `ROADMAP.md`, décision D3, règle G5 et règle de rendu dans `CLAUDE.md`. Aucun code du jeu modifié. Vérifié : relecture seule. Question au propriétaire : machine de référence et niveau par défaut (D3).
